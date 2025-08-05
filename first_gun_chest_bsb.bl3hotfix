@@ -1,0 +1,10 @@
+@title First Gun Chest: Blood-Starved Beast (Level 1)
+@version 1.0.2
+@author Fixed
+@categories chests, cheat
+
+### Spawns a level 1 Blood-Starved Beast SMG in the intro white chest
+### Safe for new saves — no locked slots, just one gun
+
+# Replace chest loot with one Blood-Starved Beast
+SparkEarlyLevelPatchEntry,(1,1,0,Recruitment_P),/Game/Missions/Plot/EP01_ChildrenOfTheVault/LootDef_Global_WhiteChest_ChildrenOfTheVault.LootDef_Global_WhiteChest_ChildrenOfTheVault,DefaultLoot.DefaultLoot[0].ItemAttachments,0,,((Itm=/Game/PatchDLC/Alisma/Gear/Weapons/SMG/EridianSMG/Balance/Balance_SMG_05_BloodStarvedBeast.Balance_SMG_05_BloodStarvedBeast,InvBalance=/Game/PatchDLC/Alisma/Gear/Weapons/SMG/EridianSMG/Balance/Balance_SMG_05_BloodStarvedBeast.Balance_SMG_05_BloodStarvedBeast,AttachmentPointName=Center,Probability=(BaseValueConstant=1)))
